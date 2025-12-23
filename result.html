@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result | NakliNews AI</title>
+    <style>
+        :root {
+            --bg: #121212;
+            --card: #1e1e1e;
+            --gold: #FFD700;
+            --red: #ff4d4d;
+            --green: #4CAF50;
+        }
+        body {
+            background-color: var(--bg);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .result-card {
+            background-color: var(--card);
+            padding: 2rem;
+            border-left: 5px solid {{ color }};
+            margin-bottom: 2rem;
+        }
+        .result-text {
+            color: {{ color }};
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        button {
+            background: var(--gold);
+            color: black;
+            border: none;
+            padding: 0.8rem 2rem;
+            font-weight: bold;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="result-card">
+            <p class="result-text">{{ result }}</p>
+            <p>Confidence: {{ confidence }}</p>
+        </div>
+        
+        <h3>Original Text:</h3>
+        <p>{{ text }}</p>
+        
+        <button onclick="window.location.href='/'">ANALYZE ANOTHER</button>
+    </div>
+</body>
+</html>
